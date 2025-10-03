@@ -1,0 +1,2 @@
+# OdooPlatform
+Odoo platform
